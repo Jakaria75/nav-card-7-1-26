@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "plan": "Basic",
+    "price": 9,
+    "billing": "month",
+    "features": [
+      "5 Projects",
+      "10 GB Storage",
+      "Basic Support",
+      "Single User"
+    ],
+    "popular": false
+  },
+  {
+    "id": 2,
+    "plan": "Standard",
+    "price": 29,
+    "billing": "month",
+    "features": [
+      "20 Projects",
+      "50 GB Storage",
+      "Priority Support",
+      "Up to 5 Users"
+    ],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "plan": "Premium",
+    "price": 59,
+    "billing": "month",
+    "features": [
+      "Unlimited Projects",
+      "200 GB Storage",
+      "24/7 Support",
+      "Unlimited Users"
+    ],
+    "popular": false
+  }
+]
